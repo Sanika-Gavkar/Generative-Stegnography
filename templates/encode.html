@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Encode</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Encode Secret Message</h1>
+
+    <form method="POST">
+
+        <div class="form-group">
+
+            <input type="text"
+                   name="prompt"
+                   placeholder="Enter AI Prompt"
+                   required>
+
+            <textarea name="secret_message"
+                      placeholder="Enter Secret Message"
+                      required></textarea>
+
+        </div>
+
+        <button type="submit">
+            Generate AI Image
+        </button>
+
+    </form>
+
+    <br>
+
+    {% if image_path %}
+
+        <img src="/{{ image_path }}"
+             class="generated-image">
+
+        <br><br>
+
+        <a href="/{{ image_path }}" download>
+
+            <button>
+                Download Secure Image
+            </button>
+
+        </a>
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/dashboard">
+
+        <button class="back-btn">
+            Back
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+</html>

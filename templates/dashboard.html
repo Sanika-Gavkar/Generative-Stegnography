@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Steganography Dashboard</h1>
+
+    <h3>Public Key</h3>
+
+    <textarea rows="8" readonly>
+{{ public_key }}
+    </textarea>
+
+    <h3>Private Key</h3>
+
+    <textarea rows="8" readonly>
+{{ private_key }}
+    </textarea>
+
+    <a href="/encode">
+
+        <button>
+            Encode
+        </button>
+
+    </a>
+
+    <br><br>
+
+    <a href="/decode">
+
+        <button>
+            Decode
+        </button>
+
+    </a>
+
+    <br><br>
+
+    <a href="/logout">
+
+        <button>
+            Logout
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+</html>

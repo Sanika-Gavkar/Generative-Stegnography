@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Decode</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Decode Secret Message</h1>
+
+    <form method="POST"
+          enctype="multipart/form-data">
+
+        <input type="file"
+               name="image"
+               accept="image/*"
+               required>
+
+        <button type="submit">
+            Decode Message
+        </button>
+
+    </form>
+
+    <br>
+
+    {% if error %}
+
+        <p class="error">
+            {{ error }}
+        </p>
+
+    {% endif %}
+
+    {% if secret_message %}
+
+        <div class="message-box">
+
+            <h2>Secret Message:</h2>
+
+            <p>{{ secret_message }}</p>
+
+        </div>
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/dashboard">
+
+        <button class="back-btn">
+            Back
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+</html>
